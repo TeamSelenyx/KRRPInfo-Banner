@@ -14,66 +14,57 @@
 -->
 <season>
   <title>시즌 42 업데이트 일정</title>
-  <image>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/S42_update_preview.jpg</image>
-  
-  <day date="2026-11-12">
-    <item>신규 트랙 챌린지</item>
-    <item>랠리전</item>
-    <item>머지타운 스테이지 오픈</item>
-    <item>이벤트 - 시즌 교환소</item>
-    <item>이벤트 - 센터 카트 지금 PICK!</item>
-    <item>이벤트 - S42 신규 시즌 워밍 업 타임</item>
-    <item>이벤트 - 붐힐 어드벤처</item>
-    <item>카트 센터 - 기사 2종(레전드/스피드 카트), 마카롱(레전드/캐릭터)</item>
-    <item>행운의 별자리 - 스틸러(레전드/아이템 카트)</item>
-    <item>행운의 별자리 - 책책박사(레전드/펫)</item>
-    <item>시즌마다 열리는 상자 - 사진작가 첸첸(레전드/캐릭터)</item>
-    <item>배찌 아울렛 - 배찌 기상학자 코스튬 &amp; 마카롱 세리머니 카드</item>
-    <item>시크릿 키 대박 구매 찬스</item>
-    <item>큐브 팡팡 - 파브르 배찌(레전드/캐릭터)</item>
+  <image>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/S42_update_preview_2.jpg</image>
+
+  <day date="2026-12-11">
+    <item>챔피언스 트로피</item>
+    <item>이벤트 - 하트퀸 미즈 로두마니</item>
+    <item>이벤트 - 비밀의 문을 열어라</item>
+    <item>행운의 별자리 - 네온비트 세트</item>
+    <item>코스튬 전용 별 보석 재화 교환 이벤트</item>
   </day>
 
-  <day date="2026-11-15">
-    <item>시즌 부스터 버프</item>
-    <item>행운의 별 보석 사전 판매</item>
-  </day>
-
-  <day date="2026-11-19">
-    <item>이벤트 - 수능 기념 특별 지급 이벤트</item>
-  </day>
-
-  <day date="2026-11-20">
+  <day date="2026-12-18">
     <item>카트 실험실</item>
-    <item>피버 레이스</item>
-    <item>이벤트 - 비밀화원을 찾아온 사슴</item>
-    <item>이벤트 - 비밀의 로즈게이트</item>
-    <item>행운의 별자리 - 마술사 토끼(레전드/플라잉 펫)</item>
-    <item>누적 소비 이벤트</item>
-    <item>행운의 별 보석 대박 구매 찬스</item>
+    <item>챔피언스 모드</item>
+    <item>이벤트 - 오후의 티타임 세트</item>
+    <item>이벤트 - 크리스마스 특집 스티커 지급</item>
+    <item>이벤트 - 넥슨어린이재활병원 10주년 캠페인</item>
+    <item>골드 기어 뒤집기-호박 캔디(레전드/아이템/카트)</item>
+    <item>트윙클 스타 - 산타 데이지</item>
+    <item>산타 데이지 소원석 대박 구매 찬스</item>
   </day>
 
-  <day date="2026-11-21">
-    <item>CP전</item>
+  <day date="2026-12-19">
+    <item>이벤트 - 메리 크리스마스</item>
   </day>
 
-  <day date="2026-11-27">
-    <item>신규 트랙 챌린지</item>
-    <item>에너지 경기장</item>
-    <item>이벤트 - 비밀화원의 달콤한 선물</item>
-    <item>이벤트 - 연말 출석 챌린지</item>
-    <item>2026 연말 맞이 아이템 건전지 구매 - 테두리, 계기판, 배경, 시상대</item>
+  <day date="2026-12-25">
+    <item>붐힐 서바이벌</item>
+    <item>챔피언스 트로피</item>
+    <item>이벤트 - 비밀화원 시즌 배경</item>
+    <item>이벤트 - 크리스마스의 선물</item>
+    <item>이벤트 - 주사위 선글라스</item>
+    <item>크리스마스 맞이 랭킹전 버프</item>
+    <item>이벤트 - 연말 누적 로그인</item>
+    <item>유니크 캐릭터 재출시</item>
   </day>
 
-  <day date="2026-12-01">
-    <item>월간 패스-아기 복돼지(레전드/아이템 카트), 체리맛 진저 쿠키(레어/펫)</item>
+  <day date="2026-12-28">
+    <item>이벤트 - 2026년 20,000 BYE~ BYE~</item>
   </day>
 
-  <day date="2026-12-04">
-    <item>얼티밋 리그 &amp; 얼티밋 오픈 이벤트</item>
-    <item>이벤트 - 토피넛 헤어장식</item>
+  <day date="2026-12-31">
+    <item>이벤트 - 희망 가득 새해맞이</item>
   </day>
 
-  <day date="2026-12-06">
-    <item>이벤트 - 시즌 부스터 누적 접속</item>
+  <day date="2027-01-01">
+    <item>신규 업적</item>
+    <item>이벤트 - 밀크티 등장식</item>
+    <item>이벤트 - 새해맞이 스페셜</item>
+    <item>이벤트 - 애프터눈티 오라</item>
+    <item>신정 맞이 랭킹전 버프</item>
+    <item>윈터 판타지 세트</item>
+    <item>월간 패스-제이드 커비(레전드/스피드카트), 싱잉 티팟(레어/플라잉 펫)</item>
   </day>
 </season>
